@@ -1,4 +1,4 @@
-Essa pagina ira mostrar a localização das praias no mapa, para ela utilizaremos AppBar: Para criar uma barra de opções que vai conter três widgets iconbutton dentro. ficando fixa na parte inferior da tela seus parametro são:
+Essa pagina ira mostrar a localização das praias no mapa, para ela utilizaremos AppBar: Para criar uma barra de opções que vai conter três widgets iconbutton dentro. ficando fixa na parte inferior da tela seus parâmetro são:
 * title: Widget;
 * actions: List<Widget>
 * backgroundColor: Color
@@ -15,7 +15,7 @@ já os parametros do iconbutton:
 * tooltip: "Botão de Casa".
 * alignment: Alignment.center.
 
-Já na parte de cima utilizaremos TextField para criar uma barra de pesquisa. Seus parametros são:
+Já na parte de cima utilizaremos TextField para criar uma barra de pesquisa. Seus parâmetros são:
 
 * decoration: InputDecoration(value)
 * keyboardType: TextInputType.text
@@ -25,7 +25,7 @@ Já na parte de cima utilizaremos TextField para criar uma barra de pesquisa. Se
 * onSubmitted: (value)
 * maxLength: 30
 
-E para o mapa, utilizaremos uma biblioteca google_maps_flutter para integrar o google maps com o app. Seus parametros são:
+E para o mapa, utilizaremos uma biblioteca google_maps_flutter para integrar o google maps com o app. Seus parâmetros são:
 
 * initialCameraPosition: CameraPosition
 * onMapCreated: (GoogleMapController controller)
