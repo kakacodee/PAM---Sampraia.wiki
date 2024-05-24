@@ -1,0 +1,1 @@
+Nesta pagina continuaremos usando os widgets de textfield, iconbutton e appbar. Porém agora usaremos o icon button também para os símbolos de avaliação
