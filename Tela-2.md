@@ -18,4 +18,5 @@ E para as imagens utilizaremos o widget image. Seus principais parâmetros são:
 * Image(image: AssetImage('assets/imagem.png'), repeat: ImageRepeat.repeat)
 * Image(image: AssetImage('assets/imagem.png'), color: Colors.blue, colorBlendMode: BlendMode.darken)
 
+![image](https://github.com/kakacodee/PAM---Sampraia/assets/131719356/ddda7156-db9b-4f9c-bdea-416584ec56e8)
 
