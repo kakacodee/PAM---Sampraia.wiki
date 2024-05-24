@@ -1,1 +1,1 @@
-Welcome to the PAM---Sampraia wiki!
+Sejam bem-vindos a Sampraia, seu app para programar suas férias da melhor possível.
