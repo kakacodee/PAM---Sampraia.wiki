@@ -1,4 +1,4 @@
-A tela 2 mostrara todas as praia de São Paulo em uma lista, podendo classifica-las positivamente e negativamente. Nesta pagina continuaremos usando os widgets de textfield, iconbutton e appbar. Porém agora usaremos o icon button também para os símbolos de avaliação, também usaremos um widget text para os textos. Seus principais parâmetros são: 
+A tela 2 mostrara todas as praia de São Paulo em uma lista, sendo classificadas positivamente e negativamente. Nesta pagina continuaremos usando os widgets de textfield, iconbutton e appbar. Porém agora usaremos o icon button também para os símbolos de avaliação, também usaremos um widget text para os textos. Seus principais parâmetros são: 
 
 * Text('Olá, mundo!').
 * Text('Texto Estilizado', style: TextStyle(color: Colors.blue, fontSize: 18)).
