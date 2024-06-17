@@ -2,4 +2,4 @@ A tela 3 será para mostrar as avaliações de texto e descrição da praia, ass
 
 
 
-![image](https://github.com/kakacodee/PAM---Sampraia/assets/131719356/088d752a-896b-4dee-8f7b-243ad5f40b58)
+![14261483-10e6-48e3-a421-d32a20cb5c94](https://github.com/kakacodee/PAM---Sampraia/assets/131719356/a260a48b-c5b6-4956-9445-535019deb566)
