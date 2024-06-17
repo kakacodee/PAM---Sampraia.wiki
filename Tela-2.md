@@ -20,3 +20,4 @@ E para as imagens utilizaremos o widget image. Seus principais parâmetros são:
 
 ![image](https://github.com/kakacodee/PAM---Sampraia/assets/131719356/ddda7156-db9b-4f9c-bdea-416584ec56e8)
 
+![8d4d8e1b-727b-4ee4-8c8f-baaf35f1a423](https://github.com/kakacodee/PAM---Sampraia/assets/131719356/519c20ac-c6ea-4c5b-a611-0a5879a494c0)
