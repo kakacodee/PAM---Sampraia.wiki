@@ -1,1 +1,1 @@
-Sampraia é um aplicativo que exibe avalições da situação das praias em São Paulo como a maré, a quantidade de pessoas na praia, a poluição na água e, com esses dados te dar a melhor opção de praia para você passar suas férias.
+Sampraia é um aplicativo que exibe avalições da situação das praias em São Paulo como a maré, a quantidade de pessoas na praia, a poluição na água e, com esses dados te dar a melhor opção de praia para você passar suas férias, contando com uma interface simples e limpa, além de uma paleta de cores agradável.
