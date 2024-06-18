@@ -1,4 +1,5 @@
 Durante o processo de desenvolvimento tivemos alguns impecílios que dificultaram a semelhança do resultado final do app com o seu respectivo protótipo.
+Apesar disso, foi muito proveitoso a pogramação desse app e todos os aprendizados que pudemos absorver nesse meio tempo.
 Dito isso, vamos as telas:
 Tela 1 (tela de entrada):
 ![Captura de tela 2024-06-17 224453](https://github.com/kakacodee/PAM---Sampraia/assets/131719356/3d1ff0e8-8ccd-4f10-8893-53d359a9b6d9)
